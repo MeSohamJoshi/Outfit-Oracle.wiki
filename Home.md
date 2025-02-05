@@ -25,17 +25,23 @@ Welcome to the Outfit-Oracle wiki!
 
 ## Roles
 
-- **Project Lead**: _Replace this with the first name of the person(s) assuming this role_
-- **Project Manager**: _Replace this with the first name of the person(s) assuming this role_
-- **Architect / Tech Lead**: _Replace this with the first name of the person(s) assuming this role_
-- **Developers**: _Replace this with the first name of the person(s) assuming this role_
-- **DevOps / Automation**: _Replace this with the first name of the person(s) assuming this role_
-- **Test Engineer**: _Replace this with the first name of the person(s) assuming this role_
-- **UX Designer**: _Replace this with the first name of the person(s) assuming this role_
-- **Requirements Engineer**: _Replace this with the first name of the person(s) assuming this role_
+
+
 
 ## Project Risks
-> _Replace this with a list of any risks that you see to completing the project scope_
+>* **Scope Creep:** Grow beyond your initial feature set to something that is unrealistic to accomplish within a semester. 
+>* **Data Processing Complexity:** Huge amounts of active user data getting efficiently processed. 
+>* **AI Recommendation Accuracy:** Outfit recommendations should be relevant and personalized. 
+>* **Cloud Storage & Sync Issues:** Real-time synchronization across devices. 
+>* **User Adoption & Experience:** An intuitive interface will foster more user buy-in. 
+>* **Integration with External APIs:** Heavy reliance on weather APIs, third-party integrations
+
+ 
 
 ## Assumptions
-> _Replace this with a list of any assumptions you are making about this project_
+> Users will log in and maintain their inventory current with their wardrobe items in stock.
+>Better engagement and conversion by users due to AI recommendations.
+>Secure, scalable cloud storage and synchronization.
+>Target users of the system will be fashion-conscious individuals, professionals, and frequent travelers.
+>Weather data integration will be reliable and real-time.
+>Agile development allows for iterative improvement based on user feedback.
