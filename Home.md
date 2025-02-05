@@ -40,9 +40,9 @@ Welcome to the Outfit-Oracle wiki!
 * Implements front-end state management and ensures cross-device compatibility.
 
 **Ajinkya Sachin Bhamre– Backend Developer**
-* Develops and maintains the Django-based backend architecture.
-* Manages data storage, retrieval, and integration with AI-powered recommendations.
-* Ensures system performance, security, and efficient database management.
+* Develop the Node.js and Express.js backend by designing RESTful APIs for perfect data communication.
+* Manages MongoDB for efficient storage, retrieval, and integration with AI-powered recommendations.
+* Ensuring performance, security, and scalability of the systems for API efficiency and backend operations.
 
 **Aashay Anjaria – DevOps Engineer & Frontend Developer**
 * Oversees the CI/CD pipelines with automated deployments. Manages scalable and secure cloud infrastructure. 
