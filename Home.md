@@ -6,10 +6,22 @@ Welcome to the Outfit-Oracle wiki!
 > It allows users to keep an inventory of their wardrobe so that repetition can be avoided and one can use their clothes to maximum effect. With AI-driven insights at hand, the Outfit Oracle simplifies daily outfit decisions, cuts decision fatigue, and instills confidence in the users' fashion choices.
 
 ### Project Vision
-> _Replace this with a description of the vision of the project_
+> Outfit Oracle's vision is to provide an AI-powered wardrobe assistant. It intelligently will manage one's personal collection of clothing and enable easy outfit choices.
+>
+> Using state-of-the-art technology in machine learning, cloud computing, and updating with the latest information regarding real-time weather, this system will offer recommendations to optimize one's choices regarding the selection of clothes on an occasion or varied weather.
+>
+> In the long run, Outfit Oracle plans to evolve into a social platform for fashion in which users share outfits, give and receive feedback, and find out about new sustainable fashion through data-driven insights.
 
 ### Project Scope
-> _Replace this with a description of the project scope - what will actually be completed this semester_
+> The development focus for Outfit Oracle this semester is to deliver a functional prototype with core features that can set a strong foundation for its future expansion. Key deliverables will include the following:
+>
+> * **Wardrobe Inventory Management:** This allows users to log their clothing items, along with images, descriptions, and categories of the items.
+* > **Outfit History Tracking:** It maintains the history of outfits worn on specific dates to help users avoid repetition.
+* > **AI-Based Outfit Recommendations:** It suggests outfits based on past selections, event types, and weather data. 
+* > **Multi-Device Cloud Synchronization:** Ensures accessibility across multiple devices. 
+* > **User-Friendly Interface:** Intuitive UI for seamless navigation and outfit planning. 
+>
+> Future enhancements beyond this semester could include advanced AI-driven recommendations, social wardrobe sharing, and sustainability insights.
 
 ## Roles
 
