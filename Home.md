@@ -1,9 +1,9 @@
 Welcome to the Outfit-Oracle wiki!
 
 ## Project Overview
-> _Outfit Oracle is an intelligent wardrobe management system that helps users organize their clothes, keeps track of outfit history, and makes AI-powered recommendations based on past fashion choices, events, and weather conditions. This project brings together data analytics, machine learning, and cloud storage into one seamless and intuitive experience.
+> Outfit Oracle is an intelligent wardrobe management system that helps users organize their clothes, keeps track of outfit history, and makes AI-powered recommendations based on past fashion choices, events, and weather conditions. This project brings together data analytics, machine learning, and cloud storage into one seamless and intuitive experience.
 
-It allows users to keep an inventory of their wardrobe so that repetition can be avoided and one can use their clothes to maximum effect. With AI-driven insights at hand, the Outfit Oracle simplifies daily outfit decisions, cuts decision fatigue, and instills confidence in the users' fashion choices._
+> It allows users to keep an inventory of their wardrobe so that repetition can be avoided and one can use their clothes to maximum effect. With AI-driven insights at hand, the Outfit Oracle simplifies daily outfit decisions, cuts decision fatigue, and instills confidence in the users' fashion choices.
 
 ### Project Vision
 > _Replace this with a description of the vision of the project_
