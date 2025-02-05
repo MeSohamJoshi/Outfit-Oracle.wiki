@@ -39,9 +39,9 @@ Welcome to the Outfit-Oracle wiki!
  
 
 ## Assumptions
-> Users will log in and maintain their inventory current with their wardrobe items in stock.
->Better engagement and conversion by users due to AI recommendations.
->Secure, scalable cloud storage and synchronization.
->Target users of the system will be fashion-conscious individuals, professionals, and frequent travelers.
->Weather data integration will be reliable and real-time.
->Agile development allows for iterative improvement based on user feedback.
+>* Users will log in and maintain their inventory current with their wardrobe items in stock.
+>* Better engagement and conversion by users due to AI recommendations.
+>* Secure, scalable cloud storage and synchronization.
+>* Target users of the system will be fashion-conscious individuals, professionals, and frequent travelers.
+>* Weather data integration will be reliable and real-time.
+>* Agile development allows for iterative improvement based on user feedback.
