@@ -24,7 +24,29 @@ Welcome to the Outfit-Oracle wiki!
 > Future enhancements beyond this semester could include advanced AI-driven recommendations, social wardrobe sharing, and sustainability insights.
 
 ## Roles
+**Soham Joshi – Project Manager & Data Analyst (Project Lead)**
+* Oversees the project implementation plan to meet all milestones and deadlines.
+* Directs team collaboration, task assignment, and monitoring of progress within the team.
+* Keeps up with data analysis, maintaining recommendations for further enhancement of outfit suggestions.
 
+**Dharani Patel – Test Engineer**
+* Ensures system stability and reliability through thorough testing.
+* Conducts UI/UX testing, finds, and resolves issues for better user experiences.
+* Integrates automated and manual testing methods to ensure quality.
+
+**Carson Lee – Frontend Developer**
+* Designs and develops an intuitive and responsive React.js-based user interface.
+* Focuses on creating an engaging, user-friendly experience with seamless navigation.
+* Implements front-end state management and ensures cross-device compatibility.
+
+**Ajinkya Sachin Bhamre– Backend Developer**
+* Develops and maintains the Django-based backend architecture.
+* Manages data storage, retrieval, and integration with AI-powered recommendations.
+* Ensures system performance, security, and efficient database management.
+
+**Aashay Anjaria – DevOps Engineer & Frontend Developer**
+* Oversees the CI/CD pipelines with automated deployments. Manages scalable and secure cloud infrastructure. 
+* In addition, participates in front-end development to further assist in performance optimization and responsiveness.
 
 
 
