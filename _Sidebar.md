@@ -1,4 +1,4 @@
-# Project Navigation
+# Outfit - Oracle
 
 - [Home](Home)
 - [Project Overview](Project-Overview)
