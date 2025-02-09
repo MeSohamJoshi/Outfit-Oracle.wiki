@@ -5,6 +5,7 @@
 * [Project Overview](Project-Overview)
 * [Project Vision](Project-Vision)
 * [Project Scope](Project-Scope)
+* [Project Board](https://github.com/YourOrg/YourRepo/projects/1) <!-- update this URL -->
 
 ### Requirements
 * [Major Features](features)
