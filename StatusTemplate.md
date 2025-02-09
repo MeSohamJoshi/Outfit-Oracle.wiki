@@ -1,59 +1,84 @@
 # Project Status Update
 
-_remove any comments in this markdown file that are italicized._
+_remove any italicized instructions before publishing your final status._
 
-_below specify which sprint, and whether it is the End of the sprint, or Mid of the sprint, and provide date._
+_below specify which sprint, and whether it is the End of the sprint or Mid of the sprint, and provide date._
 ### Mid of Sprint N
-### Date:  9/20/2024
+### Date:  MM/DD/YYYY
 
-## Major Project Feature Summary:
+## Major Project Feature Summary
 
 **Major Project Feature % completed to date**
 
-| Feature                                     | Status            | Completion Percentage |
-| ------------------------------------------- | ----------------- | --------------------- |
-| Getting the time module                     | :green_circle:    | 100%                  |
-| Time reporting dashboard                    | :yellow_circle:   | 40%                   |
-| Prediction Module                           | :yellow_circle:   | 15%                   |
-| Performance testing                         | :red_circle:      | 0%                    |
-| Integration of authentication with platform | :yellow_circle:   | 10%                   |
-| Full CI/CD implementation to AWS            | :red_circle:      | 0%                    |
-| Usability testing                           | :red_circle:      | 0%                    |
+| Feature                                       | Status            | Completion % |
+| --------------------------------------------- | ----------------- | ------------ |
+| Wardrobe Inventory & Management               | :green_circle:    | 100%         |
+| Outfit History Tracking                       | :yellow_circle:   | 50%          |
+| AI Recommendations                            | :yellow_circle:   | 15%          |
+| Weather API Integration                       | :red_circle:      | 0%           |
+| Performance testing                           | :red_circle:      | 0%           |
+| CI/CD implementation                          | :red_circle:      | 0%           |
+| Usability testing                             | :red_circle:      | 0%           |
+
+> _Update these features to match your current backlog. Use emojis like :green_circle: or :red_circle: to show progress._
 
 ## Current Project Status: AMBER
-_give a high level assessment of the status of the project.  Assess the project as either GREEN: all is going as planned, AMBER: there are some concerns with the progress, or technical challenges, or RED: we feel that the project is in trouble.   Describe why you assessed the project the way you did._
 
-Having trouble getting the time module to work.  The API we were depending on is 
-not working as expected.   If we can solve that then we’ll be back on track
+_briefly explain why you chose GREEN, AMBER, or RED for overall health._
 
-## Team Goals for the upcoming week: 
-_describe the major goals that the team will focus on for the next week_
+> Example:  
+> “We’re facing some delays in integrating the Weather API, which is key to real-time outfit recommendations. Expecting a resolution next week once we finalize the correct API subscription.”
 
-We want to resolve the technical issue with the deployment tool.  Other than that our 
-main goal is to finish the get the time feature.  
+## Team Goals for the upcoming week
 
-## Individual Team Member Status:
-_For each team member, describe what work was done in the past week, how it contributed to which feature, and what is that team member's planned activities for the upcoming week_
+_highlight 2-3 main goals for the team_
 
-* **Frank**: Worked on Building out the automated test pipeline, contributing to the CI/CD feature.  Becoming more familiar with some of the devops tooling. 
-     **This coming week:** complete the testing pipeline 
+> Example:
+> 1. Finish Weather API integration.  
+> 2. Begin user testing on the Wardrobe Management feature.  
+> 3. Deploy the staging environment to Heroku for broader testing.
 
-* **Chai**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
-     **This coming week:** be able to run one full performance test
+## Individual Team Member Status
 
-## Team activities:
+_for each team member, describe past week’s work and next week’s plan_
 
-_Description of activities in past week and who was involved.  List meetings and their purpose and who attended_
+- **Soham**:  
+  - **Last Week**: Created endpoint to log user outfits in the database. Researched caching solutions.  
+  - **Next Week**: Implement caching layer for repeated weather API calls, coordinate with AI module design.
 
-* Working group meeting 2/14/2022 All, except Chai
-* Pair programming on the reporting dashboard API 2/12, 2/13 Frank & Chai
+- **Dharani**:  
+  - **Last Week**: Set up Jest and Cypress test frameworks, began writing unit tests for the wardrobe endpoints.  
+  - **Next Week**: Expand coverage to AI recommendation module, start integration tests.
 
-## Team Project Decisions:
+- **Carson**:  
+  - **Last Week**: Built initial React UI for adding clothing items.  
+  - **Next Week**: Enhance UI to display outfit history and handle user feedback for recommendations.
 
-_Include any decisions that were made which change the project vision, scope, requirements or architecture.  Also include rationale for decision_
+- **Ajinkya**:  
+  - **Last Week**: Deployed Node.js server to Heroku, set up MongoDB Atlas.  
+  - **Next Week**: Optimize database queries, handle environment variable security.
 
-* Increased scope to include usability testing of the front-end GUI.  We realized that this was crucial to make sure that ...
+- **Aashay**:  
+  - **Last Week**: Created CI/CD pipeline in GitHub Actions for automatic builds and tests.  
+  - **Next Week**: Integrate Docker-based deployment, refine pipeline for staging environment.
 
-## Other Comments:
-_this is anything else to be raised for attention_
-No other comments
+## Team Activities
+
+_list relevant meetings, pair-programming sessions, or major decisions_
+
+> Example:
+> - 2/14: Full team stand-up (all members present). Discussed user feedback on UI.  
+> - 2/15: Pair programming session (Carson & Ajinkya) to debug Heroku deployment.
+
+## Team Project Decisions
+
+_note any major pivots, changes in scope, or technology decisions made this sprint_
+
+> Example:
+> - Decided to shift from a free Weather API to a paid tier due to rate limits.  
+> - Postponed “social sharing” feature to next semester.
+
+## Other Comments
+
+_anything else worth mentioning?_
+No other comments.
