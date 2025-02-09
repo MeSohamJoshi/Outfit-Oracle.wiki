@@ -1,37 +1,42 @@
-### Replace this with the project name 
-* [Project Overview](../wiki)
+### Outfit Oracle
+* [Home](Home)
+
+### Vision & Scope
+* [Project Overview](Project-Overview)
+* [Project Vision](Project-Vision)
+* [Project Scope](Project-Scope)
 
 ### Requirements
-* [Major Features](../wiki/features)
-* [Prototypes](../wiki/prototypes)
+* [Major Features](features)
+* [Prototypes](prototypes)
 
 ### Architecture
-* [Technology stack](../wiki/arch-tech-stack)
-* [Architecture Diagrams](../wiki/arch-diagrams)
-* [Automation](../wiki/automation)
+* [Technology Stack](arch-tech-stack)
+* [Architecture Diagrams](arch-diagrams)
+* [Automation](automation)
 
 ### Testing
-* [Testing Plans](../wiki/testing-plans)
-* [Testing Results](../wiki/testing-results)
+* [Testing Plans](testing-plans)
+* [Testing Results](testing-results)
 
 ### Status
 
 ##### Sprint 1
-* [Sprint 1 Objectives](../wiki/start-sprint1-plan)
-* [Mid Sprint 1 status](../wiki/mid-sprint1-status)
-* [End Sprint 1 status](../wiki/end-sprint1-status)
+* [Sprint 1 Objectives](start-sprint1-plan)
+* [Mid Sprint 1 status](mid-sprint1-status)
+* [End Sprint 1 status](end-sprint1-status)
 
-#### Sprint 2
-* [Sprint 2 Objectives](../wiki/start-sprint2-plan)
-* [Mid Sprint 2 status](../wiki/mid-sprint2-status)
-* [End Sprint 2 status](../wiki/end-sprint2-status)
+##### Sprint 2
+* [Sprint 2 Objectives](start-sprint2-plan)
+* [Mid Sprint 2 status](mid-sprint2-status)
+* [End Sprint 2 status](end-sprint2-status)
 
-#### Sprint 3
-* [Sprint 3 Objectives](../wiki/start-sprint3-plan)
-* [Mid Sprint 3 status](../wiki/mid-sprint3-status)
-* [End Sprint 3 status](../wiki/end-sprint3-status)
+##### Sprint 3
+* [Sprint 3 Objectives](start-sprint3-plan)
+* [Mid Sprint 3 status](mid-sprint3-status)
+* [End Sprint 3 status](end-sprint3-status)
 
-#### Sprint 4
-* [Sprint 4 Objectives](../wiki/start-sprint4-plan)
-* [Mid Sprint 4 status](../wiki/mid-sprint4-status)
-* [End Sprint 4 status](../wiki/end-sprint4-status)
+##### Sprint 4
+* [Sprint 4 Objectives](start-sprint4-plan)
+* [Mid Sprint 4 status](mid-sprint4-status)
+* [End Sprint 4 status](end-sprint4-status)
