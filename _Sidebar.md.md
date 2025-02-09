@@ -11,9 +11,11 @@
 * [Prototypes](prototypes)
 
 ### Architecture
-* [Technology Stack](arch-tech-stack)
-* [Architecture Diagrams](arch-diagrams)
-* [Automation](automation)
+* [Solution Overview](Solution-Overview)
+* [Technology Stack](Technology-Stack)
+* [Architecture Diagrams](Architecture-Diagrams)
+* [Automation](Automation)
+
 
 ### Testing
 * [Testing Plans](testing-plans)
