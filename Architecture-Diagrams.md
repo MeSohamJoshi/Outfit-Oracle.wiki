@@ -4,7 +4,7 @@
 
 _Include a short explanation of the diagram and paste the image directly into your wiki._
 
-![Context Diagram](../path/to/your/context-diagram.png)
+![Context Diagram](https://github.com/MeSohamJoshi/Outfit-Oracle/blob/main/Wiki%20Images/Context%20Diagram.png)
 
 **Diagram Explanation:**
 - **User** interacts with the **Outfit Oracle Web App**.  
