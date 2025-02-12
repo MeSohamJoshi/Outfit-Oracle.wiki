@@ -59,6 +59,7 @@ This serverless and cloud-native architecture reduces maintenance effort, minimi
 
 #### Common User Actions
 * **Adding Clothing Items** – Users catalog clothing items with descriptions and photos.
+* **Searching/Browsing Clothing Items - Users browse and search through clothing items based on photos and descriptions.
 * **Tracking Outfit History** – Users can store past outfits to avoid repetition.
 * **Getting AI-Based Outfit Recommendations** – Outfits are suggested by the system based on occasion, weather, and personal taste.
 * **Access on Multiple Devices** – Wardrobe data is synced across devices for convenient access.
@@ -78,14 +79,14 @@ The REST API-based design allows frontend, backend, and AI services to be built 
 
 * **Cloud-Native Strategy**
 
-Hosting on AWS Lambda, Firebase, and MongoDB Atlas minimizes server maintenance, lowers costs, and offers high availability and disaster recovery. The system auto-scales based on demand, without provisioning unnecessary resources
+Hosting on AWS Lambda, Firebase, and MongoDB Atlas minimizes server maintenance, lowers costs, and offers high availability and disaster recovery. The system auto-scales based on demand, without provisioning unnecessary resources, to keep costs low while still remaining loyal to demands on the system. 
 
 * **User-Centric Design**
 
 Designed with React.js for a responsive interface, Outfit Oracle guarantees snappy interactions, real-time updates, and accessibility on any device. Serverless functionality and database optimization provide optimum speed, and cloud-based image storage (AWS S3) provides effortless media management.
 
 
-The scalable, modular, and cloud-native architecture guarantees long-term growth, effortless maintenance, and future-proof flexibility without the need for significant structural redesign
+The scalable, modular, and cloud-native architecture guarantees long-term growth, effortless maintenance, and future-proof flexibility without the need for significant structural redesign. This allows future updates, modules, or replacements to be done without a large amount of overhaul on the system.
 
 ## Future Expansion
 The solution is designed with scalability in consideration to incorporate possible future features like:
