@@ -3,7 +3,7 @@
 Below is a breakdown of the tools, languages, and infrastructure we plan to use.
 
 ## Frontend
-#### React.js (v18+)
+### React.js (v18+)
 
 **Purpose:**
 * Provides a new, component-based frontend for the web app.
@@ -15,7 +15,7 @@ Below is a breakdown of the tools, languages, and infrastructure we plan to use.
 * Extremely efficient in building single-page applications (SPAs), reducing page reloads.
 * Reusable component-based structure, which makes UI development modular and scalable.
 
-#### Tailwind CSS (v3+)
+### Tailwind CSS (v3+)
 
 **Purpose:**
 * A utility-first CSS framework for building neat and responsive UIs quickly.
@@ -27,7 +27,7 @@ Below is a breakdown of the tools, languages, and infrastructure we plan to use.
 * Highly customizable to fit branding and user interface needs.
 
 ## Backend
-#### Node.js (v18 LTS) + Express.js (v4+)
+### Node.js (v18 LTS) & Express.js (v4+)
 
 **Purpose:**
 * Handles REST API requests, performs business logic, and communicates with the database.
@@ -38,7 +38,7 @@ Below is a breakdown of the tools, languages, and infrastructure we plan to use.
 * Non-blocking I/O model, hence it is extremely scalable and efficient to use in real-time applications.
 * Extensive package ecosystem (NPM) for easy integration with authentication, security, and performance libraries.
 
-#### Mongoose (v6+) for MongoDB
+### Mongoose (v6+) for MongoDB
 
 **Purpose:**
 * Offers an object modeling tool with formal schema definitions and simple query execution.
@@ -50,7 +50,7 @@ Below is a breakdown of the tools, languages, and infrastructure we plan to use.
 * Offers pre- and post-hooks, making it simple to incorporate business logic.
 
 ## Database
-#### MongoDB (v5+)
+### MongoDB (v5+)
 
 **Purpose:**
 * Stores user profiles, clothing items, outfit history, and AI-generated recommendations.
@@ -62,7 +62,7 @@ Below is a breakdown of the tools, languages, and infrastructure we plan to use.
 * Supports indexing, aggregation, and geospatial queries, which are useful for personalized recommendations.
 
 ## Hosting & Infrastructure
-#### GitHub (Version Control & Repository Management)
+### GitHub (Version Control & Repository Management)
 
 **Purpose:**
 * Manages and stores all source code for frontend, backend, and AI components.
@@ -73,7 +73,7 @@ Below is a breakdown of the tools, languages, and infrastructure we plan to use.
 * Supports pull request and branching workflows, enabling organized development.
 * Integration with CI/CD tools for automated building, testing, and deployment.
 
-#### GitHub Actions (CI/CD Pipeline)
+### GitHub Actions (CI/CD Pipeline)
 
 **Purpose:**
 * Automates code building, testing, and deployment to prevent human error.
@@ -84,7 +84,7 @@ Below is a breakdown of the tools, languages, and infrastructure we plan to use.
 * Supports custom workflows, which makes it versatile for frontend, backend, and database migrations.
 * Automatically triggers builds and deployments for continuous integration and delivery.
 
-#### AWS S3 (Image Storage)
+### AWS S3 (Image Storage)
 
 **Purpose:**
 * Stores user-uploaded wardrobe images in a highly secure, scalable cloud storage service.
@@ -94,7 +94,7 @@ Below is a breakdown of the tools, languages, and infrastructure we plan to use.
 * Highly durable and available, with quick image retrieval in the web app.
 * Simple to integrate with AWS Lambda, with enhanced performance for AI-based image processing.
 
-#### AWS Lambda 
+### AWS Lambda 
 
 **Purpose:**
 * May serve as an alternative hosting platform for rapid backend deployments.
