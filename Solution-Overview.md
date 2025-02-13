@@ -59,7 +59,7 @@ This serverless and cloud-native architecture reduces maintenance effort, minimi
 
 #### Common User Actions
 * **Adding Clothing Items** – Users catalog clothing items with descriptions and photos.
-* **Searching/Browsing Clothing Items - Users browse and search through clothing items based on photos and descriptions.
+* **Searching/Browsing Clothing Items** - Users browse and search through clothing items based on photos and descriptions.
 * **Tracking Outfit History** – Users can store past outfits to avoid repetition.
 * **Getting AI-Based Outfit Recommendations** – Outfits are suggested by the system based on occasion, weather, and personal taste.
 * **Access on Multiple Devices** – Wardrobe data is synced across devices for convenient access.
