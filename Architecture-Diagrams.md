@@ -59,7 +59,4 @@ This Container Diagram shows the internal and external components of the Outfit 
 * Collaborates with user behavior pattern training in real time to enhance recommendation quality over time.
 * Coordinates with the AI Recommendation Engine to optimize outfit suggestions.
 
-## Legend / Key
 
-* **Arrows**: Show which way data flows (AI processing, database searches, API requests).
-* **Boxes**: Show external services (outside the box) and system components (within the boundary).
