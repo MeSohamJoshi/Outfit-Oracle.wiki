@@ -2,7 +2,7 @@
 
 ## Context Diagram (C4 - Level 1)
 
-![Context Diagram](https://github.com/MeSohamJoshi/Outfit-Oracle/blob/main/Wiki%20Images/Context%20Diagram.png)
+![Context Diagram](https://github.com/MeSohamJoshi/Outfit-Oracle/blob/main/Wiki%20Images/Context%20Diagram.drawio.png)
 
 **Diagram Explanation:**
 
@@ -10,10 +10,8 @@ The figure indicates the high-level architecture of the Outfit Oracle system, il
 
 * User interacts with the Outfit Oracle Web App on which they execute actions such as adding clothes to their wardrobe, viewing history of outfits, and receiving suggestions.
 * Web App interacts with the Backend API (Node.js/Express) to execute user requests.
-* Database (MongoDB) stores and retrieves user wardrobe information, outfit history, and preferences.
 * The backend calls the Weather API to retrieve real-time weather information, enhancing outfit suggestions according to climatic conditions.
 * The AI Recommendation Engine takes in information about the user wardrobe, historical outfit data, and weather data and outputs personalized outfit recommendations.
-* The AI Model interprets user behavior, fine-tuning recommendation precision with time.
 * Admin & IT Support monitor system security, system performance, and user management for a smooth user experience.
 
 This design offers a scalable, efficient, and AI-driven wardrobe management system with high performance and security.
