@@ -30,12 +30,10 @@
 >
 > * User Interface (React.js Web App) – The user interacts with the system using a simple web interface.
 > * Backend API (Node.js/Express.js) – Manages business logic, authentication, and data processing.
-> * Database (MongoDB) – Retains wardrobe information, outfit history, and AI-driven recommendations.
-> * AI Recommendation Engine (Flask/Python) – Processes user behavior and outfit trends to deliver personalized suggestions.
 > * Weather API – Offers current weather information for weather-conscious outfit suggestions.
 > * Admin & IT Support Panel – Provides performance monitoring, user management, and security management.
 >
-> ![Context Diagram](https://github.com/MeSohamJoshi/Outfit-Oracle/blob/main/Wiki%20Images/Context%20Diagram.png)
+> ![Context Diagram](https://github.com/MeSohamJoshi/Outfit-Oracle/blob/main/Wiki%20Images/Context%20Diagram.drawio.png)
 
 
 ### Container View
