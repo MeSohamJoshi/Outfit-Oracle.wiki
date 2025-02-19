@@ -17,7 +17,9 @@ Welcome to the Outfit-Oracle wiki!
 >
 >* **Wardrobe Inventory Management:** This allows users to log their clothing items, along with images, descriptions, and categories of the items.
 >* **Outfit History Tracking:** It maintains the history of outfits worn on specific dates to help users avoid repetition.
->* **AI-Based Outfit Recommendations:** It suggests outfits based on past selections, event types, and weather data. 
+>* **AI-Based Outfit Recommendations:** It suggests outfits based on past selections, event types, and weather data.
+>* **Weather-Based Outfit Suggestions:** Outfit suggestions are AI-generated to update in response to real-time weather conditions, such as >temperature, rain, seasons, and events to deliver style and comfort.
+>* **Calendar & Event-Based Outfit Planning:** Plan outfits in seconds using AI-powered recommendations synchronized with Google Calendar, >considering event type, venue, dress code, and weather
 >
 > Future enhancements beyond this semester could include advanced AI-driven recommendations, social wardrobe sharing, and sustainability insights.
 
