@@ -3,8 +3,6 @@
 
 ### Vision & Scope
 * [Project Overview](Project-Overview)
-* [Project Vision](Project-Vision)
-* [Project Scope](Project-Scope)
 * [Project Board](https://github.com/users/MeSohamJoshi/projects/2)
 
 ### Requirements
