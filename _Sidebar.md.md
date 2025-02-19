@@ -7,7 +7,7 @@
 
 ### Requirements
 * [Major Features](features)
-* [Prototypes](prototypes)
+* [Prototypes](UI-Prototypes)
 
 ### Architecture
 * [Solution Overview](Solution-Overview)
