@@ -19,3 +19,9 @@ Allows the user to see previously worn outfits.
 ## Settings Screen
 General settings screen that allows the user to modify their personal settings.
 ![Settings screen](https://github.com/MeSohamJoshi/Outfit-Oracle/blob/main/Wiki%20Images/UI%20Prototypes/Settings.png)
+
+![Log in Page](https://github.com/MeSohamJoshi/Outfit-Oracle/blob/main/Wiki%20Images/New%20Wireframe%201.png)
+
+![Home Page](https://github.com/MeSohamJoshi/Outfit-Oracle/blob/main/Wiki%20Images/New%20Wireframe%202.png)
+
+![Navigation](https://github.com/MeSohamJoshi/Outfit-Oracle/blob/main/Wiki%20Images/New%20Wireframe%203.png)
