@@ -1,7 +1,7 @@
 # Project Status Update
 
 ### Mid of Sprint 1
-### Date:  2/25/2024
+### Date:  2/25/2025
 ## Major Project Feature Summary:
 
 **Major Project Feature % completed to date**
@@ -19,7 +19,7 @@
 | Perform Initial UI/UX Testing | :red_circle: | 0% |
 | Test Backend Authentication API | :red_circle: | 0% |
 
-## Current Project Status:
+## Current Project Status: :green_circle:
 The backend is finished, i.e., API design, MongoDB schema implementation, and JWT/OAuth user authentication. Frontend is under work, i.e., routing has been implemented but UI authentication and API integration are still ongoing. Setup and testing of CI/CD pipeline has not been started yet, hence these are to be given the highest priority in the next iteration.
 
 The next priority will be to complete frontend authentication UI, set it up with the backend, and start initial testing on authentication endpoints. If all these goals can be met, the project will be well on its way to successful conclusion.
