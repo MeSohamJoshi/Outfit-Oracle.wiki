@@ -13,6 +13,7 @@
 | Implement User Authentication (Signup/Login with JWT) | :green_circle: | 100% |
 | AI-Based Outfit Recommendation Engine | :red_circle: | 0% |
 | Event-Based Outfit Planning| :red_circle: | 0% |
+| Weather-Based Outfit Suggestions| :red_circle: | 0% |
 | Frontend UI Implementation | :red_circle: | 0% |
 | Set Up CI/CD Pipeline with GitHub Actions | :red_circle: | 0% |
 | Connect MongoDB Atlas to Backend | :yellow_circle: | 40% |
