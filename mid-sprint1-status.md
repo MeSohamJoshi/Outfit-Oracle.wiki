@@ -8,15 +8,15 @@
 
 | Feature | Status | Completion Percentage |
 | -- | -- | -- |
-| Set up Node.js & Express Backend | :green_circle: | 100% |
+| Backend Setup (Express.js, API structure) | :green_circle: | 100% |
 | Design and Implement MongoDB Schema | :green_circle: | 100% |
 | Implement User Authentication (Signup/Login with JWT) | :green_circle: | 100% |
-| Set Up React.js Project with Routing | :yellow_circle: | 50% |
-| Develop Authentication UI (Login/Signup Page)| :yellow_circle: | 40% |
-| Design Initial UI Wireframes for Core Features | :red_circle: | 0% |
+| AI-Based Outfit Recommendation Engine | :red_circle: | 0% |
+| Event-Based Outfit Planning| :red_circle: | 0% |
+| Frontend UI Implementation | :red_circle: | 0% |
 | Set Up CI/CD Pipeline with GitHub Actions | :red_circle: | 0% |
 | Connect MongoDB Atlas to Backend | :yellow_circle: | 40% |
-| Perform Initial UI/UX Testing | :red_circle: | 0% |
+| Perform UI/UX Testing | :red_circle: | 0% |
 | Test Backend Authentication API | :red_circle: | 0% |
 
 ## Current Project Status: :green_circle:
