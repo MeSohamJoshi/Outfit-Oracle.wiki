@@ -8,16 +8,16 @@
 
 | Feature | Status | Completion Percentage |
 | -- | -- | -- |
-| Set up Node.js & Express Backend | :green_circle: | 100% |
+| Backend Setup (Express.js, API structure) | :green_circle: | 100% |
 | Design and Implement MongoDB Schema | :green_circle: | 100% |
 | Implement User Authentication (Signup/Login with JWT) | :green_circle: | 100% |
-| Set Up React.js Project with Routing | :green_circle: | 1000% |
-| Develop Authentication UI (Login/Signup Page)| :green_circle: | 1000% |
-| Design Initial UI Wireframes for Core Features | :green_circle:| 1000% |
-| Set Up CI/CD Pipeline with GitHub Actions | :green_circle: | 100% |
-| Connect MongoDB Atlas to Backend | :green_circle: | 100% |
-| Perform Initial UI/UX Testing | :yellow_circle: | 50% |
-| Test Backend Authentication API | :green_circle: | 100% |
+| AI-Based Outfit Recommendation Engine | :red_circle: | 0% |
+| Event-Based Outfit Planning| :red_circle: | 0% |
+| Frontend UI Implementation | :red_circle: | 10% |
+| Set Up CI/CD Pipeline with GitHub Actions | :yellow_circle: | 80% |
+| Connect MongoDB Atlas to Backend | :yellow_circle: | 80% |
+| Perform UI/UX Testing | :red_circle: | 10% |
+| Test Backend Authentication API | :red_circle: | 10% |
 
 ## Current Project Status: :green_circle:
 Sprint 1 managed to deliver a functional backend and authentication system. Frontend authentication UI is complete and implemented against the backend. CI/CD pipeline and MongoDB Atlas integration were done. UI/UX testing, however, lags behind and will be pushed to Sprint 2 for completion.
