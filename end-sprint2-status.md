@@ -46,8 +46,8 @@
 **This week:** Fine tune UI components and focus on creating the event planning feature.
 ## Team activities:
 
-* **Friday Meeting (3/7/2025)**: Confirmed all features that have been implemented and that core functionalities have been met.
-* **Tuesday Meeting (3/11/2025):** Planned for the next activities to include incorporating the event-based outfit planning (Google Calendar integration) and performing advanced testing.
+* **Friday Meeting (3/14/2025)**: Confirmed all features that have been implemented and that core functionalities have been met.
+* **Tuesday Meeting (3/18/2025):** Planned for the next activities to include incorporating the event-based outfit planning (Google Calendar integration) and performing advanced testing.
 
 ## Team Project Decisions:
 1. The following week will be dedicated to adding Google Calendar so users can plan outfits for future events.
