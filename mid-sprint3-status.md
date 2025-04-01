@@ -12,13 +12,13 @@
 | Design and Implement MongoDB Schema | :green_circle: | 100% |
 | Implement User Authentication (Signup/Login with JWT) | :green_circle: | 100% |
 | AI-Based Outfit Recommendation Engine | :red_circle: | 10% |
-| Event-Based Outfit Planning| :red_circle: | 0% |
-| Weather-Based Outfit Suggestions| :red_circle: | 0% |
+| Event-Based Outfit Planning| :yellow_circle: | 50% |
+| Weather-Based Outfit Suggestions| :yellow_circle: | 50% |
 | Frontend UI Implementation | :red_circle: | 20% |
 | Set Up CI/CD Pipeline with GitHub Actions | :red_circle: | 60% |
-| Connect MongoDB Atlas to Backend | :yellow_circle: | 40% |
-| Perform UI/UX Testing | :red_circle: | 10% |
-| Test Backend Authentication API | :red_circle: | 0% |
+| Connect MongoDB Atlas to Backend | :yellow_circle: | 80% |
+| Perform UI/UX Testing | :red_circle: | 30% |
+| Test Backend Authentication API | :red_circle: | 20% |
 
 ## Current Project Status: :yellow_circle:
 1. AI Model Development is ongoing. The initial dataset preparation and AI model training have been started, but full integration with the backend has not been performed yet.
