@@ -3,7 +3,7 @@
 ## Sprint Overview
 Sprint 3 is focused on making Outfit Oracle better and faster by finishing top-tier features and optimizing the user interface. In this sprint, event-based outfit planning feature integrated with Google Calendar will be deployed, the wardrobe management UI will be streamlined, comprehensive UI/UX and API testing will be conducted, and the backend will be optimized for fast AI recommendations. The target is to produce a highly integrated, high-performing system meeting quality standards and providing an excellent user experience.
 
-# Core Objectives for Sprint 2
+# Core Objectives for Sprint 3
 
 ## Backend Development
 1. Implement and integrate event planning functionality using the Google Calendar API.
