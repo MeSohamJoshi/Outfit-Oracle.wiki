@@ -1,7 +1,7 @@
 # Project Status Update
 
-### Mid of Sprint 2
-### Date:  3/11/2025
+### Mid of Sprint 3
+### Date:  4/01/2025
 ## Major Project Feature Summary:
 
 **Major Project Feature % completed to date**
@@ -15,41 +15,42 @@
 | Event-Based Outfit Planning| :yellow_circle: | 50% |
 | Weather-Based Outfit Suggestions| :yellow_circle: | 50% |
 | Frontend UI Implementation | :red_circle: | 20% |
-| Set Up CI/CD Pipeline with GitHub Actions | :red_circle: | 60% |
+| Set Up CI/CD Pipeline with GitHub Actions | :yellow_circle: | 60% |
 | Connect MongoDB Atlas to Backend | :yellow_circle: | 80% |
 | Perform UI/UX Testing | :red_circle: | 30% |
 | Test Backend Authentication API | :red_circle: | 20% |
 
 ## Current Project Status: :yellow_circle:
-1. AI Model Development is ongoing. The initial dataset preparation and AI model training have been started, but full integration with the backend has not been performed yet.
-2. Wardrobe UI is progressing, with the foundation layout and navigation prepared. Search & filtering functionality is being enhanced.
-3. Frontend integration of AI recommendations in progress, with initial UI elements implemented.
-4. CI/CD setup partially complete, with workflow improvements for AI model deployment in progress.
-5. Image uploading and Firebase integration have not been initiated and are marked as a priority for next week.
+1. The project is progressing steadily with visible progress.
+2. The backend team is integrating the Google Calendar API and optimizing AI endpoints, though there is still much work to be done on future event planning and latency optimization.
+3. The frontend team is enhancing the wardrobe management UI and adding event-based planning capabilities.
+4. The DevOps team has strengthened the CI/CD pipeline and enhanced monitoring systems.
+5. Detailed testing is still in the initial stages.
 
 ## Team Goals for the upcoming week: 
-1. Complete AI model integrate with backend API.
-2. Wardrobe UI complete, including search, filtering, and improved responsiveness.
-3. Start implementing image upload feature, along with Firebase Storage integration.
-4. Polish frontend UI to properly display AI-based recommendations.
-5. Start initial testing of AI API responses for recommendations.
+1. Complete the Google Calendar API integration with the event planning module.
+2. Optimize AI recommendation endpoints to have lower latency and improved performance.
+3. Enhance the wardrobe management interface to have full event-based planning and improved navigation.
+4. Complete the implementation of search and filtering improvements.
+5. Extend the CI/CD pipeline with additional automated testing workflows.
+6. Begin end-to-end testing for all new features created.
 
 ## Individual Team Member Status:
-* Soham & Aashay: Finalize AI training and connect it with the backend API.
+* Soham & Aashay: Integrated Google Calendar API into the backend and initiated event-based outfit planning functionality.
 
-**This week:** Working on AI model training and recommendation logic.
-* Ajinkya & Dharani: Complete API integration and testing for AI recommendations.
+**This week:** Finish integrating event-based planning with the Google Calendar API and optimize the event-based outfit planning features further.
+* Ajinkya & Dharani: Refactored and optimized the AI recommendation endpoints for better backend performance.
 
-**This week:** Backend API setup for AI-based outfit recommendations.
-* Carson & Aashay: Implement image upload functionality and UI refinements.
+**This week:** Reduce latency further and optimize the AI endpoints for scalability.
+* Carson & Aashay: Enhanced wardrobe management UI and began implementing event-based planning features on the frontend.
 
-**This week:** Developed wardrobe management UI and search/filtering features.
+**This week:** Complete wardrobe UI enhancements and implement event-based planning features fully for better user experience.
 ## Team activities:
 
-* **Friday Meeting (3/7/2025)**: Discussed AI model progress and next steps for API integration.
-* **Tuesday Meeting (3/11/2025):** Planned wardrobe UI enhancements and Firebase Storage.
+* **Friday Meeting (3/28/2025)**: Reviewed and discussed backend integration status and API performance optimization techniques.
+* **Tuesday Meeting (4/1/2025):** Confirmed frontend optimization next steps and further CI/CD pipeline improvements.
 
 ## Team Project Decisions:
-1. Confirmed AI model should prioritize outfit history and user preferences.
-2. Decided on Firebase Storage for storing wardrobe images efficiently.
-3. Prioritized frontend AI recommendation UI improvements for better user experience.
+1. Prioritized event-based outfit planning implementation for an improved user experience.
+2. Agreed on a phased backend optimization approach for system stability.
+3. Decided on incorporating more test coverage for UI and API components to ensure quality standards.
