@@ -21,34 +21,33 @@
 | Test Backend Authentication API | :red_circle: | 20% |
 
 ## Current Project Status: :yellow_circle:
-1. Preparation of datasets and training of AI models have started but without full integration with the backend.
-2. Design and navigation of the foundation have been prepared. Search and filter functionality are being added.
-3. Basic UI elements for AI-powered outfit suggestions are in progress.
+1. The backend team successfully integrated the Google Calendar API and applied event-based outfit planning, and significant work on AI endpoint optimization.
+2. The frontend team polished the wardrobe management interface and added event-based planning features, resulting in a much better user experience.
+3. The DevOps team enhanced the CI/CD pipeline and reinforced monitoring systems to make deployment stable.
 4. In-progress setup with continuous workflow optimization to facilitate AI model deployment.
-5. Image uploading and Firebase integration have been initiated and are marked as a priority for next week.
+5. Although major features like the AI recommendation system and weather-based suggestions need further fine-tuning, the overall system is very integrated and is reaching the right standards of quality.
 
 ## Team Goals for the upcoming week: 
-1. Provide the functionality to plan future events using the Google Calendar API.
-2. Perform thorough UI/UX testing and backend API testing for a robust and usable product.
-3. Resolve any small problems that were found in testing to ready the final product delivery.
-4. Polish frontend UI to properly display AI-based recommendations.
-5. Start initial testing of AI API responses for recommendations.
+1. Optimize the AI recommendation engine for lower latency and improved scalability, and finalize any remaining backend work on weather-based outfit suggestions.
+2. Polish the wardrobe management interface with final usability enhancements to ensure a smooth user experience.
+3. Enhance the UI’s search, filtering, and overall responsiveness for efficient navigation and organization.
+4. Extend the CI/CD pipeline by incorporating additional automated testing workflows and initiate comprehensive end-to-end testing of new features.
 
 ## Individual Team Member Status:
-* Soham & Aashay: Completed AI model training and integrated with Web Application
+* Soham & Aashay: Integrated the Google Calendar API into the backend and implemented core functionalities for event-based outfit planning
 
-**This week:** Finished backend API integration (weather-outfit suggestions is not included)
-* Ajinkya & Dharani: Complete API integration and testing for AI recommendations.
+**This week:** Further refine and optimize event planning features and support latency reduction in AI endpoints.
+* Ajinkya & Dharani: Refactored and optimized the AI recommendation endpoints to enhance backend performance.
 
-**This week:** Spearhead advanced testing of API endpoints and tackle refinements from test results.
-* Carson & Aashay: Delivered fully developed and honed frontend UI, including wardrobe management features.
+**This week:** Continue improvements on the AI engine, focusing on reducing latency and ensuring scalability.
+* Carson & Aashay: Enhanced the wardrobe management UI and initiated integration of event-based planning features on the frontend.
 
-**This week:** Fine tune UI components and focus on creating the event planning feature.
+**This week:** Complete final UI enhancements and ensure full integration of event planning features for improved user experience.
 ## Team activities:
 
-* **Friday Meeting (3/14/2025)**: Confirmed all features that have been implemented and that core functionalities have been met.
-* **Tuesday Meeting (3/18/2025):** Planned for the next activities to include incorporating the event-based outfit planning (Google Calendar integration) and performing advanced testing.
-
+* **Friday Meeting (4/3/2025)**: Confirmed that all features implemented during Sprint 3 have been successfully integrated and core functionalities have been met.
+* **Tuesday Meeting (4/8/2025):** Planned next activities for Sprint 4, focusing on incorporating event-based outfit planning using Google Calendar integration.
 ## Team Project Decisions:
-1. The following week will be dedicated to adding Google Calendar so users can plan outfits for future events.
-2. Priorities will be placed on comprehensive UI/UX and backend API testing of product resilience before release.
+1. Prioritization of event-based wardrobe planning was established to provide an improved user experience.
+2. A phased roadmap was agreed on for backend optimization to maintain system stability as a whole.
+3. Better test coverage was decided for both UI and API modules to attain quality requirements.
