@@ -85,14 +85,5 @@ The purpose of testing is to:
 - **Git (Branching):** Used `Testing` branch for all test work
 - **VS Code:** Code editor for writing and managing test scripts
 
----
 
-## Importance of Testing
-
-- Prevents bugs from reaching users
-- Ensures backend logic works under all conditions
-- Helps maintain app quality as features grow
-- Builds trust in the product and development process
-
----
 
