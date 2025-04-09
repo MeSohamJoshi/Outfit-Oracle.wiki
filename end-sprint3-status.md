@@ -11,14 +11,14 @@
 | Backend Setup (Express.js, API structure) | :green_circle: | 100% |
 | Design and Implement MongoDB Schema | :green_circle: | 100% |
 | Implement User Authentication (Signup/Login with JWT) | :green_circle: | 100% |
-| AI-Based Outfit Recommendation Engine | :yellow_circle: | 50% |
-| Event-Based Outfit Planning| :red_circle: | 0% |
-| Weather-Based Outfit Suggestions| :red_circle: | 20% |
-| Frontend UI Implementation | :yellow_circle: | 45% |
+| AI-Based Outfit Recommendation Engine | :yellow_circle: | 60% |
+| Event-Based Outfit Planning| :green_circle: | 100% |
+| Weather-Based Outfit Suggestions| :yellow_circle: | 70% |
+| Frontend UI Implementation | :green_circle: | 90% |
 | Set Up CI/CD Pipeline with GitHub Actions | :yellow_circle: | 80% |
-| Connect MongoDB Atlas to Backend | :yellow_circle: | 60% |
-| Perform UI/UX Testing | :red_circle: | 30% |
-| Test Backend Authentication API | :red_circle: | 20% |
+| Connect MongoDB Atlas to Backend | :green_circle: | 100% |
+| Perform UI/UX Testing | :yellow_circle: | 40% |
+| Test Backend Authentication API | :yellow_circle: | 40% |
 
 ## Current Project Status: :yellow_circle:
 1. The backend team successfully integrated the Google Calendar API and applied event-based outfit planning, and significant work on AI endpoint optimization.
