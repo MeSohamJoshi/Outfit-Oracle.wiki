@@ -59,7 +59,7 @@ This Container Diagram shows the internal and external components of the Outfit 
 
 ## High-Level System Architecture
 
-![High-Level System Architecture](https://github.com/MeSohamJoshi/Outfit-Oracle/blob/main/Untitled%20diagram-2025-04-09-221122.png)
+![High-Level System Architecture](https://github.com/MeSohamJoshi/Outfit-Oracle/blob/main/TechStackDiagram.png)
 
 **Diagram Explanation:**
 
