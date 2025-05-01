@@ -1,3 +1,5 @@
+
+***
 #  Test Execution Report – Outfit Oracle
 
 
@@ -6,8 +8,6 @@
 **Test Mode:** Automated Functional & API Testing  
 
 
-[test results](C:\Users\dhara\OneDrive\Desktop\Outfit-Oracle\Backend\test-results\results.xml)
----
 
 ## Summary
 
